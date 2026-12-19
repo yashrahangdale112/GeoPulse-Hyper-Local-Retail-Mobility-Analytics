@@ -5,8 +5,7 @@
 [![Tests](https://img.shields.io/badge/Tests-Pytest-0A9EDC.svg)](tests/test_geopulse.py)
 
 **Internship Project — Infotact Solutions (Data Associate L1. Intern)**  
-**Author:** Yash Rahangdale (`yashrahangdale112@gmail.com`) | **Ref. No.:** `ITS/DA/1932`
-
+**Author:** Yash Rahangdale (`yashrahangdale112@gmail.com`) |
 ---
 
 ## Business Question
