@@ -1,0 +1,35 @@
+{
+  "forecasting": {
+    "split_date": "2026-10-24",
+    "best_model": "RandomForest",
+    "models": {
+      "Ridge_Baseline": {
+        "mae": 2.206,
+        "rmse": 2.838,
+        "r2": 0.5945,
+        "train_rows": 12992,
+        "test_rows": 4142
+      },
+      "RandomForest": {
+        "mae": 2.051,
+        "rmse": 2.673,
+        "r2": 0.6402,
+        "train_rows": 12992,
+        "test_rows": 4142
+      },
+      "GradientBoosting": {
+        "mae": 2.06,
+        "rmse": 2.68,
+        "r2": 0.6383,
+        "train_rows": 12992,
+        "test_rows": 4142
+      }
+    }
+  },
+  "clustering": {
+    "algorithm": "KMeans",
+    "n_clusters": 4,
+    "silhouette_score": 0.3692,
+    "zones_clustered": 25
+  }
+}

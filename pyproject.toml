@@ -1,0 +1,9 @@
+[project]
+name = "geopulse-retail-mobility-analytics"
+version = "1.0.0"
+description = "Hyper-Local Retail Mobility Analytics (Infotact Solutions Internship Project)"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

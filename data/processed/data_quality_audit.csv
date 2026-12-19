@@ -1,0 +1,7 @@
+status,reason,record_count,pct_of_raw
+excluded,invalid_trip_distance,1459,1.2
+excluded,non_positive_fare,973,0.8
+excluded,missing_or_invalid_timestamp,973,0.8
+excluded,unmapped_zone_id,972,0.8
+excluded,invalid_passenger_count,486,0.4
+retained,retained,116718,96.0

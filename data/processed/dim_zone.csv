@@ -1,0 +1,26 @@
+zone_id,zone_name,borough,retail_profile,latitude,longitude,base_demand
+161,Midtown Center,Manhattan,Flagship & Office,40.758,-73.9772,95
+237,Upper East Side South,Manhattan,Luxury & Boutique,40.7686,-73.9656,82
+236,Upper East Side North,Manhattan,Neighborhood Retail,40.7774,-73.9566,74
+162,Midtown East,Manhattan,Office & Quick-Service,40.7565,-73.9718,78
+230,Times Sq/Theatre District,Manhattan,Tourism & Entertainment,40.759,-73.9845,92
+186,Penn Station/Madison Sq West,Manhattan,Transit Hub,40.7505,-73.9935,88
+170,Murray Hill,Manhattan,Dining & Convenience,40.7479,-73.9757,68
+48,Clinton East,Manhattan,Dining & Nightlife,40.7623,-73.9897,72
+79,East Village,Manhattan,Lifestyle & Nightlife,40.7265,-73.9815,76
+234,Union Sq,Manhattan,High-Street Retail,40.7359,-73.9911,84
+114,Greenwich Village South,Manhattan,Boutique & Dining,40.7296,-73.9985,70
+211,SoHo,Manhattan,Fashion & Luxury,40.7233,-74.003,75
+68,East Chelsea,Manhattan,Gallery & Retail,40.7465,-73.9972,69
+13,Battery Park City,Manhattan,Financial & Mall,40.7115,-74.0167,52
+255,Williamsburg (North Side),Brooklyn,Trendy Retail & Dining,40.7181,-73.9571,64
+256,Williamsburg (South Side),Brooklyn,Neighborhood & Cafe,40.7102,-73.9585,50
+181,Park Slope,Brooklyn,Family & Local Retail,40.6721,-73.9778,48
+65,Downtown Brooklyn/MetroTech,Brooklyn,Commercial & Transit,40.6928,-73.9857,58
+97,Fort Greene,Brooklyn,Cultural & Dining,40.6892,-73.9745,42
+138,LaGuardia Airport,Queens,Airport Transit,40.7769,-73.874,66
+7,Astoria,Queens,Local High-Street,40.7644,-73.9235,46
+129,Jackson Heights,Queens,Multicultural Retail,40.7557,-73.8831,40
+82,Elmhurst,Queens,Mall & Transit,40.737,-73.8782,38
+168,Mott Haven/Port Morris,Bronx,Emerging Commercial,40.8089,-73.9228,30
+221,St. George/New Brighton,Staten Island,Ferry Terminal Retail,40.6437,-74.0736,20
