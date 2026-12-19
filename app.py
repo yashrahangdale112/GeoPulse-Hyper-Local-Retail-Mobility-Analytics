@@ -139,7 +139,7 @@ with tab_overview:
 
 with tab_geo:
     st.subheader("Spatial Distribution of Retail Mobility Zones")
-    fig_map = px.scatter_mapbox(
+    fig_map = px.scatter_map(
         f_segments,
         lat="latitude",
         lon="longitude",
@@ -157,7 +157,7 @@ with tab_geo:
         color_continuous_scale="Tealrose",
         size_max=34,
         zoom=10.6,
-        mapbox_style="carto-positron",
+        map_style="carto-positron",
     )
     fig_map.update_layout(height=540, margin=dict(l=0, r=0, t=10, b=0))
     st.plotly_chart(fig_map, use_container_width=True)
