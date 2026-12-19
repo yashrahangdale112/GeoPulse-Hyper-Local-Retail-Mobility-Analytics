@@ -3,6 +3,7 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Dashboard-Streamlit-FF4B4B.svg)](https://streamlit.io/)
 [![Tests](https://img.shields.io/badge/Tests-Pytest-0A9EDC.svg)](tests/test_geopulse.py)
+https://geopulse-hyper-local-retail-mobility-analytics-ajhpxrfs7wzzwwt.streamlit.app/
 
 **Internship Project — Infotact Solutions (Data Associate L1. Intern)**  
 **Author:** Yash Rahangdale (`yashrahangdale112@gmail.com`) |
